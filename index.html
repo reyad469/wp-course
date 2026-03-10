@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Crush | WordPress & Elementor Pro Course</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #0f172a;
+            color: #f1f5f9;
+        }
+
+        .card-gradient {
+            background: linear-gradient(145deg, rgba(30, 41, 59, 0.7) 0%, rgba(15, 23, 42, 0.8) 100%);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.3s ease;
+        }
+
+        .card-gradient:hover {
+            border-color: #6366f1;
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2);
+        }
+
+        .section-box {
+            border-radius: 12px;
+            padding: 16px;
+            margin-top: 12px;
+        }
+
+        .teach-box { background: rgba(99, 102, 241, 0.05); border-left: 4px solid #6366f1; }
+        .practice-box { background: rgba(34, 197, 94, 0.05); border-left: 4px solid #22c55e; }
+        .hw-box { background: rgba(245, 158, 11, 0.05); border-left: 4px solid #f59e0b; }
+
+        .tag-badge {
+            background: #6366f1;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 99px;
+            font-size: 11px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        header {
+            background: radial-gradient(circle at top right, #1e1b4b, #0f172a);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .custom-bullet {
+            list-style: none;
+            position: relative;
+            padding-left: 20px;
+        }
+
+        .custom-bullet::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: currentColor;
+            opacity: 0.5;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+<header class="py-20 px-6 text-center">
+    <div class="mb-4 inline-flex items-center gap-2 bg-indigo-500/10 px-4 py-2 rounded-full border border-indigo-500/20">
+        <i class="fas fa-bolt text-indigo-400 text-sm"></i>
+        <span class="text-indigo-400 text-xs font-bold uppercase tracking-widest">Premium Training</span>
+    </div>
+    <h1 class="text-4xl md:text-6xl font-black mb-4">
+        CODE <span class="text-indigo-500">CRUSH</span>
+    </h1>
+    <h2 class="text-2xl md:text-3xl font-bold text-slate-300">WordPress + Elementor Pro Mastery</h2>
+    <p class="max-w-2xl mx-auto mt-6 text-slate-400 text-lg leading-relaxed">
+        Build professional websites using WordPress, Elementor Pro, WooCommerce, ACF and dynamic content.
+    </p>
+
+    <div class="flex flex-wrap gap-4 justify-center mt-10">
+        <span class="bg-slate-800 border border-slate-700 text-indigo-300 px-6 py-2 rounded-full font-bold text-sm">3 Months</span>
+        <span class="bg-slate-800 border border-slate-700 text-indigo-300 px-6 py-2 rounded-full font-bold text-sm">2 Classes / Week</span>
+        <span class="bg-slate-800 border border-slate-700 text-indigo-300 px-6 py-2 rounded-full font-bold text-sm">24 Total Classes</span>
+        <span class="bg-indigo-600 text-white px-6 py-2 rounded-full font-bold text-sm shadow-lg shadow-indigo-500/20">Project Based</span>
+    </div>
+</header>
+
+<div class="max-w-7xl mx-auto px-6 py-20">
+    <div class="flex items-center gap-4 mb-12">
+        <div class="h-px bg-slate-800 flex-grow"></div>
+        <h2 class="text-3xl font-black uppercase tracking-tighter">Full Curriculum</h2>
+        <div class="h-px bg-slate-800 flex-grow"></div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- Class 1 -->
+        <div class="card-gradient rounded-3xl p-8 flex flex-col">
+            <div class="mb-6"><span class="tag-badge">Class 1</span></div>
+            <h3 class="text-xl font-black mb-4 text-white">WordPress Setup & Dashboard Basics</h3>
+            <div class="space-y-4">
+                <div class="section-box teach-box">
+                    <h4 class="text-xs font-black text-indigo-400 uppercase tracking-widest mb-2">What I Teach</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">How websites work (domain + hosting)</li>
+                        <li class="custom-bullet">Installing WordPress</li>
+                        <li class="custom-bullet">Dashboard overview</li>
+                        <li class="custom-bullet">Posts vs Pages</li>
+                        <li class="custom-bullet">Media library</li>
+                        <li class="custom-bullet">Installing themes</li>
+                        <li class="custom-bullet">Customize theme</li>
+                        <li class="custom-bullet">Create navigation menus</li>
+                    </ul>
+                </div>
+                <div class="section-box practice-box">
+                    <h4 class="text-xs font-black text-green-400 uppercase tracking-widest mb-2">Practice in Class</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Install WordPress</li>
+                        <li class="custom-bullet">Login and explore dashboard</li>
+                        <li class="custom-bullet">Install a theme</li>
+                        <li class="custom-bullet">Create site menu</li>
+                    </ul>
+                </div>
+                <div class="section-box hw-box">
+                    <h4 class="text-xs font-black text-amber-400 uppercase tracking-widest mb-2">Homework</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Create Home, About, Contact pages</li>
+                        <li class="custom-bullet">Create 3 sample blog posts</li>
+                        <li class="custom-bullet">Build full navigation menu</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Class 2 -->
+        <div class="card-gradient rounded-3xl p-8 flex flex-col">
+            <div class="mb-6"><span class="tag-badge">Class 2</span></div>
+            <h3 class="text-xl font-black mb-4 text-white">Elementor Basics</h3>
+            <div class="space-y-4">
+                <div class="section-box teach-box">
+                    <h4 class="text-xs font-black text-indigo-400 uppercase tracking-widest mb-2">What I Teach</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Elementor interface</li>
+                        <li class="custom-bullet">Sections & columns</li>
+                    </ul>
+                </div>
+                <div class="section-box practice-box">
+                    <h4 class="text-xs font-black text-green-400 uppercase tracking-widest mb-2">Practice in Class</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Create first landing section</li>
+                    </ul>
+                </div>
+                <div class="section-box hw-box">
+                    <h4 class="text-xs font-black text-amber-400 uppercase tracking-widest mb-2">Homework</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Design hero section</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Class 5 (Note: Using your provided sequence) -->
+        <div class="card-gradient rounded-3xl p-8 flex flex-col">
+            <div class="mb-6"><span class="tag-badge">Class 5</span></div>
+            <h3 class="text-xl font-black mb-4 text-white">Elementor Widgets</h3>
+            <div class="space-y-4">
+                <div class="section-box teach-box">
+                    <h4 class="text-xs font-black text-indigo-400 uppercase tracking-widest mb-2">What I Teach</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Heading widget</li>
+                        <li class="custom-bullet">Image widget</li>
+                        <li class="custom-bullet">Button widget</li>
+                        <li class="custom-bullet">Spacer & divider</li>
+                    </ul>
+                </div>
+                <div class="section-box practice-box">
+                    <h4 class="text-xs font-black text-green-400 uppercase tracking-widest mb-2">Practice in Class</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Create services section</li>
+                    </ul>
+                </div>
+                <div class="section-box hw-box">
+                    <h4 class="text-xs font-black text-amber-400 uppercase tracking-widest mb-2">Homework</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Design 3 service cards</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Class 6 -->
+        <div class="card-gradient rounded-3xl p-8 flex flex-col">
+            <div class="mb-6"><span class="tag-badge">Class 6</span></div>
+            <h3 class="text-xl font-black mb-4 text-white">Responsive Design</h3>
+            <div class="space-y-4">
+                <div class="section-box teach-box">
+                    <h4 class="text-xs font-black text-indigo-400 uppercase tracking-widest mb-2">What I Teach</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Mobile editing</li>
+                        <li class="custom-bullet">Margin & padding</li>
+                        <li class="custom-bullet">Tablet optimization</li>
+                    </ul>
+                </div>
+                <div class="section-box practice-box">
+                    <h4 class="text-xs font-black text-green-400 uppercase tracking-widest mb-2">Practice in Class</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Make landing page responsive</li>
+                    </ul>
+                </div>
+                <div class="section-box hw-box">
+                    <h4 class="text-xs font-black text-amber-400 uppercase tracking-widest mb-2">Homework</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Optimize page for mobile</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Class 7 -->
+        <div class="card-gradient rounded-3xl p-8 flex flex-col">
+            <div class="mb-6"><span class="tag-badge">Class 7</span></div>
+            <h3 class="text-xl font-black mb-4 text-white">Styling & Layout</h3>
+            <div class="space-y-4">
+                <div class="section-box teach-box">
+                    <h4 class="text-xs font-black text-indigo-400 uppercase tracking-widest mb-2">What I Teach</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Typography</li>
+                        <li class="custom-bullet">Colors</li>
+                        <li class="custom-bullet">Box shadows</li>
+                    </ul>
+                </div>
+                <div class="section-box practice-box">
+                    <h4 class="text-xs font-black text-green-400 uppercase tracking-widest mb-2">Practice in Class</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Style hero section</li>
+                    </ul>
+                </div>
+                <div class="section-box hw-box">
+                    <h4 class="text-xs font-black text-amber-400 uppercase tracking-widest mb-2">Homework</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Create testimonial section</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Class 8 -->
+        <div class="card-gradient rounded-3xl p-8 flex flex-col">
+            <div class="mb-6"><span class="tag-badge">Class 8</span></div>
+            <h3 class="text-xl font-black mb-4 text-white">Landing Page Project</h3>
+            <div class="space-y-4">
+                <div class="section-box teach-box">
+                    <h4 class="text-xs font-black text-indigo-400 uppercase tracking-widest mb-2">What I Teach</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Landing page structure</li>
+                        <li class="custom-bullet">Section planning</li>
+                    </ul>
+                </div>
+                <div class="section-box practice-box">
+                    <h4 class="text-xs font-black text-green-400 uppercase tracking-widest mb-2">Practice in Class</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Create full landing page</li>
+                    </ul>
+                </div>
+                <div class="section-box hw-box">
+                    <h4 class="text-xs font-black text-amber-400 uppercase tracking-widest mb-2">Homework</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Build similar landing page</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Class 9 -->
+        <div class="card-gradient rounded-3xl p-8 flex flex-col">
+            <div class="mb-6"><span class="tag-badge">Class 9</span></div>
+            <h3 class="text-xl font-black mb-4 text-white">Elementor Pro Widgets</h3>
+            <div class="space-y-4">
+                <div class="section-box teach-box">
+                    <h4 class="text-xs font-black text-indigo-400 uppercase tracking-widest mb-2">What I Teach</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Forms</li>
+                        <li class="custom-bullet">Slides</li>
+                        <li class="custom-bullet">Testimonials</li>
+                    </ul>
+                </div>
+                <div class="section-box practice-box">
+                    <h4 class="text-xs font-black text-green-400 uppercase tracking-widest mb-2">Practice in Class</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Create contact form</li>
+                    </ul>
+                </div>
+                <div class="section-box hw-box">
+                    <h4 class="text-xs font-black text-amber-400 uppercase tracking-widest mb-2">Homework</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Create lead capture section</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Class 10 -->
+        <div class="card-gradient rounded-3xl p-8 flex flex-col border border-indigo-500/30 bg-indigo-500/5">
+            <div class="mb-6"><span class="tag-badge">Class 10</span></div>
+            <h3 class="text-xl font-black mb-4 text-white">WP Mail SMTP Setup</h3>
+            <div class="space-y-4">
+                <div class="section-box teach-box">
+                    <h4 class="text-xs font-black text-indigo-400 uppercase tracking-widest mb-2">What I Teach</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Why WordPress emails fail</li>
+                        <li class="custom-bullet">SMTP vs PHP mail</li>
+                        <li class="custom-bullet">Install WP Mail SMTP plugin</li>
+                        <li class="custom-bullet">Connect with Gmail / SMTP server</li>
+                    </ul>
+                </div>
+                <div class="section-box practice-box">
+                    <h4 class="text-xs font-black text-green-400 uppercase tracking-widest mb-2">Practice in Class</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Configure WP Mail SMTP</li>
+                        <li class="custom-bullet">Send test email</li>
+                        <li class="custom-bullet">Connect Elementor form email</li>
+                    </ul>
+                </div>
+                <div class="section-box hw-box">
+                    <h4 class="text-xs font-black text-amber-400 uppercase tracking-widest mb-2">Homework</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Configure SMTP on their website</li>
+                        <li class="custom-bullet">Create working contact form that sends email</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Class 11 (Popup) -->
+        <div class="card-gradient rounded-3xl p-8 flex flex-col">
+            <div class="mb-6"><span class="tag-badge">Class 11</span></div>
+            <h3 class="text-xl font-black mb-4 text-white">Popup Builder</h3>
+            <div class="space-y-4">
+                <div class="section-box teach-box">
+                    <h4 class="text-xs font-black text-indigo-400 uppercase tracking-widest mb-2">What I Teach</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Create popup</li>
+                        <li class="custom-bullet">Triggers & display rules</li>
+                    </ul>
+                </div>
+                <div class="section-box practice-box">
+                    <h4 class="text-xs font-black text-green-400 uppercase tracking-widest mb-2">Practice in Class</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Create email popup</li>
+                    </ul>
+                </div>
+                <div class="section-box hw-box">
+                    <h4 class="text-xs font-black text-amber-400 uppercase tracking-widest mb-2">Homework</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Create discount popup</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Class 11 (Theme Builder) -->
+        <div class="card-gradient rounded-3xl p-8 flex flex-col">
+            <div class="mb-6"><span class="tag-badge">Class 11</span></div>
+            <h3 class="text-xl font-black mb-4 text-white">Theme Builder</h3>
+            <div class="space-y-4">
+                <div class="section-box teach-box">
+                    <h4 class="text-xs font-black text-indigo-400 uppercase tracking-widest mb-2">What I Teach</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Custom header</li>
+                        <li class="custom-bullet">Custom footer</li>
+                    </ul>
+                </div>
+                <div class="section-box practice-box">
+                    <h4 class="text-xs font-black text-green-400 uppercase tracking-widest mb-2">Practice in Class</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Design header</li>
+                    </ul>
+                </div>
+                <div class="section-box hw-box">
+                    <h4 class="text-xs font-black text-amber-400 uppercase tracking-widest mb-2">Homework</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Create footer layout</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Class 12 -->
+        <div class="card-gradient rounded-3xl p-8 flex flex-col">
+            <div class="mb-6"><span class="tag-badge">Class 12</span></div>
+            <h3 class="text-xl font-black mb-4 text-white">Blog Templates</h3>
+            <div class="space-y-4">
+                <div class="section-box teach-box">
+                    <h4 class="text-xs font-black text-indigo-400 uppercase tracking-widest mb-2">What I Teach</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Single post template</li>
+                        <li class="custom-bullet">Archive pages</li>
+                    </ul>
+                </div>
+                <div class="section-box practice-box">
+                    <h4 class="text-xs font-black text-green-400 uppercase tracking-widest mb-2">Practice in Class</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Create blog layout</li>
+                    </ul>
+                </div>
+                <div class="section-box hw-box">
+                    <h4 class="text-xs font-black text-amber-400 uppercase tracking-widest mb-2">Homework</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Design blog archive page</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Class 13 -->
+        <div class="card-gradient rounded-3xl p-8 flex flex-col">
+            <div class="mb-6"><span class="tag-badge">Class 13</span></div>
+            <h3 class="text-xl font-black mb-4 text-white">WooCommerce Basics</h3>
+            <div class="space-y-4">
+                <div class="section-box teach-box">
+                    <h4 class="text-xs font-black text-indigo-400 uppercase tracking-widest mb-2">What I Teach</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Install WooCommerce</li>
+                        <li class="custom-bullet">Add products</li>
+                    </ul>
+                </div>
+                <div class="section-box practice-box">
+                    <h4 class="text-xs font-black text-green-400 uppercase tracking-widest mb-2">Practice in Class</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Create sample product</li>
+                    </ul>
+                </div>
+                <div class="section-box hw-box">
+                    <h4 class="text-xs font-black text-amber-400 uppercase tracking-widest mb-2">Homework</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Add 5 products</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Class 14 -->
+        <div class="card-gradient rounded-3xl p-8 flex flex-col">
+            <div class="mb-6"><span class="tag-badge">Class 14</span></div>
+            <h3 class="text-xl font-black mb-4 text-white">Product Page Design</h3>
+            <div class="space-y-4">
+                <div class="section-box teach-box">
+                    <h4 class="text-xs font-black text-indigo-400 uppercase tracking-widest mb-2">What I Teach</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Shop layout</li>
+                        <li class="custom-bullet">Product templates</li>
+                    </ul>
+                </div>
+                <div class="section-box practice-box">
+                    <h4 class="text-xs font-black text-green-400 uppercase tracking-widest mb-2">Practice in Class</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Design product page</li>
+                    </ul>
+                </div>
+                <div class="section-box hw-box">
+                    <h4 class="text-xs font-black text-amber-400 uppercase tracking-widest mb-2">Homework</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Create product grid</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Class 15 -->
+        <div class="card-gradient rounded-3xl p-8 flex flex-col">
+            <div class="mb-6"><span class="tag-badge">Class 15</span></div>
+            <h3 class="text-xl font-black mb-4 text-white">Animations</h3>
+            <div class="space-y-4">
+                <div class="section-box teach-box">
+                    <h4 class="text-xs font-black text-indigo-400 uppercase tracking-widest mb-2">What I Teach</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Scroll animations</li>
+                        <li class="custom-bullet">Entrance effects</li>
+                    </ul>
+                </div>
+                <div class="section-box practice-box">
+                    <h4 class="text-xs font-black text-green-400 uppercase tracking-widest mb-2">Practice in Class</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Add animation to sections</li>
+                    </ul>
+                </div>
+                <div class="section-box hw-box">
+                    <h4 class="text-xs font-black text-amber-400 uppercase tracking-widest mb-2">Homework</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Create animated landing page</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Class 16 -->
+        <div class="card-gradient rounded-3xl p-8 flex flex-col">
+            <div class="mb-6"><span class="tag-badge">Class 16</span></div>
+            <h3 class="text-xl font-black mb-4 text-white">Website Project</h3>
+            <div class="space-y-4">
+                <div class="section-box teach-box">
+                    <h4 class="text-xs font-black text-indigo-400 uppercase tracking-widest mb-2">What I Teach</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Real website planning</li>
+                    </ul>
+                </div>
+                <div class="section-box practice-box">
+                    <h4 class="text-xs font-black text-green-400 uppercase tracking-widest mb-2">Practice in Class</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Start building full site</li>
+                    </ul>
+                </div>
+                <div class="section-box hw-box">
+                    <h4 class="text-xs font-black text-amber-400 uppercase tracking-widest mb-2">Homework</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Finish homepage</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Class 17 -->
+        <div class="card-gradient rounded-3xl p-8 flex flex-col">
+            <div class="mb-6"><span class="tag-badge">Class 17</span></div>
+            <h3 class="text-xl font-black mb-4 text-white">Custom Post Types</h3>
+            <div class="space-y-4">
+                <div class="section-box teach-box">
+                    <h4 class="text-xs font-black text-indigo-400 uppercase tracking-widest mb-2">What I Teach</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Create CPT</li>
+                    </ul>
+                </div>
+                <div class="section-box practice-box">
+                    <h4 class="text-xs font-black text-green-400 uppercase tracking-widest mb-2">Practice in Class</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Create Projects post type</li>
+                    </ul>
+                </div>
+                <div class="section-box hw-box">
+                    <h4 class="text-xs font-black text-amber-400 uppercase tracking-widest mb-2">Homework</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Add 3 project posts</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Class 18 -->
+        <div class="card-gradient rounded-3xl p-8 flex flex-col">
+            <div class="mb-6"><span class="tag-badge">Class 18</span></div>
+            <h3 class="text-xl font-black mb-4 text-white">ACF Basics</h3>
+            <div class="space-y-4">
+                <div class="section-box teach-box">
+                    <h4 class="text-xs font-black text-indigo-400 uppercase tracking-widest mb-2">What I Teach</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Create custom fields</li>
+                    </ul>
+                </div>
+                <div class="section-box practice-box">
+                    <h4 class="text-xs font-black text-green-400 uppercase tracking-widest mb-2">Practice in Class</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Add fields to project posts</li>
+                    </ul>
+                </div>
+                <div class="section-box hw-box">
+                    <h4 class="text-xs font-black text-amber-400 uppercase tracking-widest mb-2">Homework</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Add project details</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Class 19 -->
+        <div class="card-gradient rounded-3xl p-8 flex flex-col">
+            <div class="mb-6"><span class="tag-badge">Class 19</span></div>
+            <h3 class="text-xl font-black mb-4 text-white">Dynamic Data</h3>
+            <div class="space-y-4">
+                <div class="section-box teach-box">
+                    <h4 class="text-xs font-black text-indigo-400 uppercase tracking-widest mb-2">What I Teach</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Connect ACF with Elementor</li>
+                    </ul>
+                </div>
+                <div class="section-box practice-box">
+                    <h4 class="text-xs font-black text-green-400 uppercase tracking-widest mb-2">Practice in Class</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Create dynamic project template</li>
+                    </ul>
+                </div>
+                <div class="section-box hw-box">
+                    <h4 class="text-xs font-black text-amber-400 uppercase tracking-widest mb-2">Homework</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Add 5 dynamic projects</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Class 20 -->
+        <div class="card-gradient rounded-3xl p-8 flex flex-col">
+            <div class="mb-6"><span class="tag-badge">Class 20</span></div>
+            <h3 class="text-xl font-black mb-4 text-white">Dynamic Archives</h3>
+            <div class="space-y-4">
+                <div class="section-box teach-box">
+                    <h4 class="text-xs font-black text-indigo-400 uppercase tracking-widest mb-2">What I Teach</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Query loops</li>
+                    </ul>
+                </div>
+                <div class="section-box practice-box">
+                    <h4 class="text-xs font-black text-green-400 uppercase tracking-widest mb-2">Practice in Class</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Create project archive page</li>
+                    </ul>
+                </div>
+                <div class="section-box hw-box">
+                    <h4 class="text-xs font-black text-amber-400 uppercase tracking-widest mb-2">Homework</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Design projects listing page</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Class 21 -->
+        <div class="card-gradient rounded-3xl p-8 flex flex-col">
+            <div class="mb-6"><span class="tag-badge">Class 21</span></div>
+            <h3 class="text-xl font-black mb-4 text-white">Website Speed Optimization</h3>
+            <div class="space-y-4">
+                <div class="section-box teach-box">
+                    <h4 class="text-xs font-black text-indigo-400 uppercase tracking-widest mb-2">What I Teach</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Caching</li>
+                        <li class="custom-bullet">Image optimization</li>
+                    </ul>
+                </div>
+                <div class="section-box practice-box">
+                    <h4 class="text-xs font-black text-green-400 uppercase tracking-widest mb-2">Practice in Class</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Install caching plugin</li>
+                    </ul>
+                </div>
+                <div class="section-box hw-box">
+                    <h4 class="text-xs font-black text-amber-400 uppercase tracking-widest mb-2">Homework</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Improve site speed</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Class 22 -->
+        <div class="card-gradient rounded-3xl p-8 flex flex-col">
+            <div class="mb-6"><span class="tag-badge">Class 22</span></div>
+            <h3 class="text-xl font-black mb-4 text-white">Security & Backup</h3>
+            <div class="space-y-4">
+                <div class="section-box teach-box">
+                    <h4 class="text-xs font-black text-indigo-400 uppercase tracking-widest mb-2">What I Teach</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Backup plugins</li>
+                        <li class="custom-bullet">Security basics</li>
+                    </ul>
+                </div>
+                <div class="section-box practice-box">
+                    <h4 class="text-xs font-black text-green-400 uppercase tracking-widest mb-2">Practice in Class</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Install backup plugin</li>
+                    </ul>
+                </div>
+                <div class="section-box hw-box">
+                    <h4 class="text-xs font-black text-amber-400 uppercase tracking-widest mb-2">Homework</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Create full site backup</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Class 23 -->
+        <div class="card-gradient rounded-3xl p-8 flex flex-col">
+            <div class="mb-6"><span class="tag-badge">Class 23</span></div>
+            <h3 class="text-xl font-black mb-4 text-white">Final Project</h3>
+            <div class="space-y-4">
+                <div class="section-box teach-box">
+                    <h4 class="text-xs font-black text-indigo-400 uppercase tracking-widest mb-2">What I Teach</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Build full website</li>
+                    </ul>
+                </div>
+                <div class="section-box practice-box">
+                    <h4 class="text-xs font-black text-green-400 uppercase tracking-widest mb-2">Practice in Class</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Complete full site</li>
+                    </ul>
+                </div>
+                <div class="section-box hw-box">
+                    <h4 class="text-xs font-black text-amber-400 uppercase tracking-widest mb-2">Homework</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Prepare portfolio website</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Class 24 -->
+        <div class="card-gradient rounded-3xl p-8 flex flex-col">
+            <div class="mb-6"><span class="tag-badge">Class 24</span></div>
+            <h3 class="text-xl font-black mb-4 text-white">Launch & Freelancing</h3>
+            <div class="space-y-4">
+                <div class="section-box teach-box">
+                    <h4 class="text-xs font-black text-indigo-400 uppercase tracking-widest mb-2">What I Teach</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Deploy website</li>
+                        <li class="custom-bullet">Freelancing workflow</li>
+                    </ul>
+                </div>
+                <div class="section-box practice-box">
+                    <h4 class="text-xs font-black text-green-400 uppercase tracking-widest mb-2">Practice in Class</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Launch website</li>
+                    </ul>
+                </div>
+                <div class="section-box hw-box">
+                    <h4 class="text-xs font-black text-amber-400 uppercase tracking-widest mb-2">Homework</h4>
+                    <ul class="text-sm text-slate-300 space-y-1">
+                        <li class="custom-bullet">Create freelancing profile</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer class="py-12 border-t border-slate-800 text-center">
+    <p class="text-slate-500 text-sm font-bold uppercase tracking-widest">
+        CODE <span class="text-indigo-500">CRUSH</span> | WordPress + Elementor Pro Practical Course
+    </p>
+</footer>
+
+</body>
+</html>
